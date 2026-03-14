@@ -11,7 +11,9 @@ export default function Home() {
       <h1>Task List</h1>
       <ul>
         {tasks.map((task, index) => (
-          <li key={index}>☐ {task}</li>
+          <li key={index}>
+            <input type="checkbox" /> {task}
+          </li>
         ))}
       </ul>
     </div>
